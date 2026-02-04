@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takkale | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">Biko<span>Dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="theme-toggle">
+                <button id="theme-btn">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="./image/tech.jpg" alt="Biko Profile Photo" class="profile-pic">
+            <h1>Hi, I'm Bikila Moroda</h1>
+            <p>I am a <span id="typed-text"></span></p>
+            <a href="#projects" class="btn">See My Work</a>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a passionate frontend developer specializing in React.js, HTML, CSS, and JavaScript. I love creating responsive, interactive websites and bringing ideas to life.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skill-bar">
+            <span>HTML/CSS</span>
+            <div class="bar">
+                <div class="progress html"></div>
+            </div>
+        </div>
+        <div class="skill-bar">
+            <span>JavaScript</span>
+            <div class="bar">
+                <div class="progress js"></div>
+            </div>
+        </div>
+        <div class="skill-bar">
+            <span>React.js</span>
+            <div class="bar">
+                <div class="progress react"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-container">
+            <!-- Projects from GitHub will be inserted here dynamically -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 BikoDev | Frontend Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
